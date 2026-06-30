@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Pharmacy Benefit Rule Engine</title>
+
+<link rel="stylesheet" href="nikitastyle.css">
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+
+<h2>💊 AI PBM</h2>
+
+<p class="sub">
+Claim Processing System
+</p>
+
+
+
+<ul>
+
+
+<li>
+<a href="shivraj.html">
+📊 Dashboard
+</a>
+</li>
+
+
+
+<li>
+<a href="suraj.html">
+📝 Claim Submission
+</a>
+</li>
+
+
+
+<li>
+<a href="vaishnavi.html">
+📂 Claim Processing
+</a>
+</li>
+
+
+
+<li>
+<a href="amruta.html">
+🤖 AI Validation
+</a>
+</li>
+
+
+
+<li class="active">
+<a href="nikita.html">
+💊 Rule Engine
+</a>
+</li>
+
+
+
+<li>
+<a href="omkar.html">
+⚠ Anomaly Detection
+</a>
+</li>
+
+
+
+<li>
+<a href="gauri.html">
+⚡ Real-Time Pipeline
+</a>
+</li>
+
+
+
+<li>
+<a href="reports.html">
+📈 Reports
+</a>
+</li>
+
+
+
+<li class="logout">
+<a href="suraj.html">
+🚪 Logout
+</a>
+</li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- TOP BAR -->
+
+
+<div class="topbar">
+
+
+<div class="title">
+
+
+<h1>
+AI-Optimized PBM Claim Processing Pipeline
+</h1>
+
+
+<p>
+Intelligent Pharmacy Benefit Management Platform
+</p>
+
+
+</div>
+
+
+
+
+<div class="top-right">
+
+
+<input type="text" placeholder="Search Claims...">
+
+
+<span>
+🔔
+</span>
+
+
+<button>
+👤 Admin
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+
+<div class="main">
+
+
+
+<div class="container">
+
+
+
+<!-- RULE INPUT -->
+
+
+<div class="card">
+
+
+<h2>
+Benefit Rule Checker
+</h2>
+
+
+
+<label>
+Claim ID
+</label>
+
+<input 
+type="text"
+id="claimId"
+placeholder="Enter Claim ID"
+>
+
+
+
+<label>
+Drug Name
+</label>
+
+<input 
+type="text"
+id="drug"
+placeholder="Enter Medicine Name"
+>
+
+
+
+
+<label>
+Drug Category
+</label>
+
+
+<select id="category">
+
+
+<option value="covered">
+Covered Drug
+</option>
+
+
+<option value="noncovered">
+Non Covered Drug
+</option>
+
+
+</select>
+
+
+
+
+
+<label>
+Claim Amount
+</label>
+
+
+<input 
+type="number"
+id="amount"
+placeholder="Enter Amount"
+>
+
+
+
+
+<label>
+Insurance Plan
+</label>
+
+
+<select id="plan">
+
+
+<option value="premium">
+Premium Plan
+</option>
+
+
+<option value="basic">
+Basic Plan
+</option>
+
+
+</select>
+
+
+
+
+<button onclick="checkRules()">
+
+Check Benefit Rules
+
+</button>
+
+
+<p id="message"></p>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- RESULT -->
+
+
+<div class="card">
+
+
+<h2>
+Rule Engine Result
+</h2>
+
+
+
+
+<div class="result-box">
+
+<h3>
+Drug Eligibility
+</h3>
+
+
+<p id="eligibility">
+Waiting...
+</p>
+
+</div>
+
+
+
+
+
+<div class="result-box">
+
+<h3>
+Coverage Amount
+</h3>
+
+
+<p id="coverage">
+Not Calculated
+</p>
+
+</div>
+
+
+
+
+
+<div class="result-box">
+
+<h3>
+Copay Amount
+</h3>
+
+
+<p id="copay">
+Not Calculated
+</p>
+
+</div>
+
+
+
+
+
+
+<div class="result-box">
+
+<h3>
+Final Decision
+</h3>
+
+
+<p id="decision">
+Pending
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- WORKFLOW -->
+
+
+<div class="flow">
+
+
+<h2>
+Rule Engine Workflow
+</h2>
+
+
+
+<div class="steps">
+
+
+<div class="step">
+Claim Input
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Benefit Rules
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Coverage Check
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Decision
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<footer>
+
+© 2026 AI PBM Pharmacy Benefit Rule Engine
+
+</footer>
+
+
+
+</div>
+
+
+
+
+<script src="nikitascript.js"></script>
+
+
+</body>
+
+</html>

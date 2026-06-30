@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Claim Data Processing</title>
+
+<link rel="stylesheet" href="vaishnavistyle.css">
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+
+<h2>💊 AI PBM</h2>
+
+<p class="sub">
+Claim Processing System
+</p>
+
+
+
+<ul>
+
+<li>
+<a href="shivraj.html">📊 Dashboard</a>
+</li>
+
+
+<li>
+<a href="suraj.html">📝 Claim Submission</a>
+</li>
+
+
+<li class="active">
+<a href="vaishnavi.html">📂 Claim Processing</a>
+</li>
+
+
+<li>
+<a href="amruta.html">🤖 AI Validation</a>
+</li>
+
+
+<li>
+<a href="nikita.html">💊 Rule Engine</a>
+</li>
+
+
+<li>
+<a href="omkar.html">⚠ Anomaly Detection</a>
+</li>
+
+
+<li>
+<a href="gauri.html">⚡ Real-Time Pipeline</a>
+</li>
+
+
+<li>
+<a href="reports.html">📈 Reports</a>
+</li>
+
+
+<li class="logout">
+<a href="suraj.html">🚪 Logout</a>
+</li>
+
+
+</ul>
+
+</div>
+
+
+
+
+
+<!-- TOP BAR -->
+
+
+<div class="topbar">
+
+
+<div class="title">
+
+<h1>
+AI-Optimized PBM Claim Processing Pipeline
+</h1>
+
+
+<p>
+Intelligent Pharmacy Benefit Management Platform
+</p>
+
+</div>
+
+
+
+
+<div class="top-right">
+
+
+<input type="text" placeholder="Search Claims...">
+
+
+<span>
+🔔
+</span>
+
+
+<button>
+👤 Admin
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+
+<div class="main">
+
+
+
+<div class="container">
+
+
+
+<div class="card">
+
+
+<h2>Claim Data Input</h2>
+
+
+
+<label>Claim ID</label>
+
+<input id="claimId" type="text" placeholder="Enter Claim ID">
+
+
+
+<label>Patient ID</label>
+
+<input id="patientId" type="text" placeholder="Enter Patient ID">
+
+
+
+<label>Pharmacy Name</label>
+
+<input id="pharmacy" type="text" placeholder="Enter Pharmacy Name">
+
+
+
+<label>Medicine Name</label>
+
+<input id="medicine" type="text" placeholder="Enter Medicine Name">
+
+
+
+<label>Claim Amount</label>
+
+<input id="amount" type="number" placeholder="Enter Amount">
+
+
+
+<label>Claim Date</label>
+
+<input id="date" type="date">
+
+
+
+<button onclick="processClaim()">
+
+Process Claim Data
+
+</button>
+
+
+<p id="message"></p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>Processing Status</h2>
+
+
+
+<div class="box">
+
+<h3>Data Validation</h3>
+
+<p id="validation">
+Waiting...
+</p>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h3>Data Cleaning</h3>
+
+<p id="cleaning">
+Waiting...
+</p>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h3>Database Storage</h3>
+
+<p id="storage">
+Waiting...
+</p>
+
+</div>
+
+
+
+
+<div class="box">
+
+<h3>Final Status</h3>
+
+<p id="status">
+Pending
+</p>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="table-box">
+
+
+<h2>
+Processed Claim Records
+</h2>
+
+
+<table>
+
+
+<tr>
+
+<th>Claim ID</th>
+<th>Patient ID</th>
+<th>Amount</th>
+<th>Status</th>
+
+</tr>
+
+
+<tr>
+
+<td>CLM101</td>
+<td>P102</td>
+<td>₹2500</td>
+<td class="green">
+Processed
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>CLM102</td>
+<td>P103</td>
+<td>₹4500</td>
+<td class="green">
+Approved
+</td>
+
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="flow">
+
+
+<h2>
+Claim Processing Pipeline
+</h2>
+
+
+
+<div class="steps">
+
+
+<div class="step">
+Claim Input
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Validation
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Cleaning
+</div>
+
+
+<div class="arrow">
+➜
+</div>
+
+
+<div class="step">
+Storage
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+<script src="vaishnaviscript.js"></script>
+
+
+</body>
+
+</html>

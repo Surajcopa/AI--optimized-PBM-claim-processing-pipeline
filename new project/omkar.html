@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Anomaly Detection & Monitoring</title>
+
+<link rel="stylesheet" href="omkarstyle.css">
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+
+<h2>💊 AI PBM</h2>
+
+<p class="sub">
+Claim Processing System
+</p>
+
+
+<ul>
+
+
+<li>
+<a href="shivraj.html">
+📊 Dashboard
+</a>
+</li>
+
+
+<li>
+<a href="suraj.html">
+📝 Claim Submission
+</a>
+</li>
+
+
+<li>
+<a href="vaishnavi.html">
+📂 Claim Processing
+</a>
+</li>
+
+
+<li>
+<a href="amruta.html">
+🤖 AI Validation
+</a>
+</li>
+
+
+<li>
+<a href="nikita.html">
+💊 Rule Engine
+</a>
+</li>
+
+
+<li class="active">
+<a href="omkar.html">
+⚠ Anomaly Detection
+</a>
+</li>
+
+
+<li>
+<a href="gauri.html">
+⚡ Real-Time Pipeline
+</a>
+</li>
+
+
+<li>
+<a href="reports.html">
+📈 Reports
+</a>
+</li>
+
+
+
+<li class="logout">
+
+<a href="suraj.html">
+🚪 Logout
+</a>
+
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+
+
+
+<!-- TOP BAR -->
+
+
+<div class="topbar">
+
+
+<div class="title">
+
+
+<h1>
+AI-Optimized PBM Claim Processing Pipeline
+</h1>
+
+
+<p>
+Intelligent Pharmacy Benefit Management Platform
+</p>
+
+
+</div>
+
+
+
+<div class="top-right">
+
+
+<input type="text" placeholder="Search Claims...">
+
+
+<span>
+🔔
+</span>
+
+
+<button>
+👤 Admin
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MAIN -->
+
+<div class="main">
+
+
+
+
+
+<div class="dashboard">
+
+
+
+<!-- CLAIM MONITORING -->
+
+
+<div class="card">
+
+
+<h2>
+Claim Monitoring
+</h2>
+
+
+
+<label>
+Claim ID
+</label>
+
+
+<input 
+type="text"
+id="claimId"
+placeholder="Enter Claim ID"
+>
+
+
+
+
+<label>
+Claim Amount
+</label>
+
+
+<input 
+type="number"
+id="amount"
+placeholder="Enter Amount"
+>
+
+
+
+
+<label>
+Number of Claims Submitted
+</label>
+
+
+<input 
+type="number"
+id="count"
+placeholder="Enter Claim Count"
+>
+
+
+
+
+<button onclick="detectAnomaly()">
+
+Analyze Claim
+
+</button>
+
+
+
+<p id="result"></p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- REPORT -->
+
+
+<div class="card">
+
+
+<h2>
+Monitoring Report
+</h2>
+
+
+
+<div class="report">
+
+<h3>
+Total Claims
+</h3>
+
+<p id="total">
+1250
+</p>
+
+</div>
+
+
+
+
+
+<div class="report">
+
+<h3>
+Detected Anomalies
+</h3>
+
+<p id="anomaly">
+18
+</p>
+
+</div>
+
+
+
+
+
+<div class="report">
+
+<h3>
+Risk Level
+</h3>
+
+<p id="risk">
+Medium
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- TABLE -->
+
+
+<div class="table-box">
+
+
+<h2>
+Recent Anomaly Alerts
+</h2>
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+Claim ID
+</th>
+
+<th>
+Issue
+</th>
+
+<th>
+Risk Score
+</th>
+
+<th>
+Status
+</th>
+
+
+</tr>
+
+
+
+<tr>
+
+<td>
+CLM101
+</td>
+
+<td>
+Duplicate Claim
+</td>
+
+<td>
+90%
+</td>
+
+<td class="danger">
+High Risk
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+CLM205
+</td>
+
+<td>
+Unusual Amount
+</td>
+
+<td>
+75%
+</td>
+
+<td class="warning">
+Review
+</td>
+
+
+</tr>
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+
+<footer>
+
+© 2026 AI PBM Claim Monitoring System
+
+</footer>
+
+
+
+
+</div>
+
+
+
+
+<script src="omkarscript.js"></script>
+
+
+</body>
+
+</html>
